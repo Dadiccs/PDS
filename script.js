@@ -16,7 +16,8 @@ const PAROLE = [
   "Pappardella",
   "Capitombolo",
   "Bulbiforme",
-  "Potare"
+  "Potare",
+  "Pirlare"
 ];
 
 /* ========================================================== */
